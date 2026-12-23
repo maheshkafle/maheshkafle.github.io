@@ -67,10 +67,3 @@ Checks for UDP services such as DNS, DHCP, and SNMP.
 Useful for full coverage.
 
 `nmap -sU <IP address>`
-
-🛡️ 10. Vulnerability Scan (NSE)
-
-Uses Nmap Scripting Engine to detect common vulnerabilities.
-Useful for security audits.
-
-`nmap --script vuln <IP address>`
